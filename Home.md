@@ -23,4 +23,4 @@ Rscript script/sv_pipeline.R -i NA12878.bam -g hg38 -v ../vcf/NA12878/NA12878.vc
 
 ``` 
 
-
+The directory layout generating by script is : 
