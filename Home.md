@@ -24,3 +24,57 @@ Rscript script/sv_pipeline.R -i NA12878.bam -g hg38 -v ../vcf/NA12878/NA12878.vc
 ``` 
 
 The directory layout generating by script is : 
+
+``` {bash}
++-- delly
+¦   +-- 2021-06-25_sv2_sv_delly.sh
+¦   +-- 2021-06-25_sv_delly.sh
+¦   +-- intersect.sh
+¦   +-- sv2
+¦   ¦   +-- tmp
+¦   +-- tmp
+¦   +-- vcf_rearrange_delly.R
++-- erds
+¦   +-- 2021-06-25_sv2_sv_erds.sh
+¦   +-- 2021-06-25_sv_ERDS.sh
+¦   +-- intersect.sh
+¦   +-- sv2
+¦   ¦   +-- tmp
+¦   +-- vcf_rearrange_erds.R
++-- lumpy
+¦   +-- 2021-06-25_sv2_sv_lumpy.sh
+¦   +-- 2021-06-25_sv_lumpy.sh
+¦   +-- intersect.sh
+¦   +-- sv2
+¦   ¦   +-- tmp
+¦   +-- tmp
+¦   +-- vcf_rearrange_lumpy.R
++-- manta
+¦   +-- 2021-06-25_sv2_sv_manta.sh
+¦   +-- 2021-06-25_sv_manta.sh
+¦   +-- intersect.sh
+¦   +-- sv2
+¦   ¦   +-- tmp
+¦   +-- tmp
+¦   +-- vcf_rerrange_manta.R
++
++-- script
+¦   +-- intersect.sh
+¦   +-- NA12878.ped
+¦   +-- sv_pipeline.R
+¦   +-- vcf_rearrange_delly.R
+¦   +-- vcf_rearrange_erds.R
+¦   +-- vcf_rearrange_lumpy.R
+¦   +-- vcf_rearrange_svaba.R
+¦   +-- vcf_rerrange_manta.R
++-- svaba
+    +-- 2021-06-25_sv2_sv_svaba.sh
+    +-- 2021-06-25_sv_svaba.sh
+    +-- intersect.sh
+    +-- sv2
+    ¦   +-- tmp
+    +-- svaba_run
+```
+
+
+
