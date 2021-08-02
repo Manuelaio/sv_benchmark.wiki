@@ -11,9 +11,10 @@ SVs calling (green), processing (orange) and benchmarking (blu) was resumed in f
 ![alt text](https://github.com/Manuelaio/sv_benchmark/blob/main/flow_sv.jpg)
 
 The required input files are:
-  1. Reference file 
-  2. BAM file 
-  3. SNVs vcf 
+  1. Reference file (options`-g`)
+  2. BAM file (option `-i`)
+  3. SNVs vcf (option `-v`)
+  4. PED file (option `-p`)
   
 sv_pipeline.R creates the whole tree running the following command 
 
